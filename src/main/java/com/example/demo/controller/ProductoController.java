@@ -26,6 +26,4 @@ public class ProductoController {
 
         return "productos";
     }
-} {
-    
-}
+} 
